@@ -75,6 +75,8 @@ If you changed the schema and want to test it:
 
 - if two users read a book, opt in to show that both users read it
 
+- notifications of other users starting an activity
+
 - wrapped
 
 - TimeLine view of ALL readingactivity
